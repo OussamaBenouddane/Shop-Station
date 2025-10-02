@@ -1,0 +1,83 @@
+.item-card {
+  position: relative; /* Needed for absolute button positioning */
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.item-card a {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  width: 100%;
+}
+
+.item-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  margin-left: 20px;
+}
+
+.item-name {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.item-description {
+  color: #666;
+  font-size: 14px;
+}
+
+.item-price {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.cart-button {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 50%;
+  padding: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  transition: background 0.3s ease;
+  overflow: hidden; /* so scaling stays inside */
+}
+
+.cart-button:hover {
+  transform: scale(1.1);
+}
+
+/* Smooth icon transition */
+.cart-icon {
+  width: 24px;
+  height: 24px;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* When switching to "added" */
+.cart-button.added .cart-icon {
+  opacity: 1;
+  transform: scale(0.8); /* little pop animation */
+}
+
+.cart-button:not(.added) .cart-icon {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Optional green feedback */
+.cart-button.added {
+  background: #d4ffd4;
+  transition: background 0.4s ease;
+}

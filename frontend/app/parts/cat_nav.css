@@ -1,0 +1,25 @@
+.nav-container {
+  position: fixed;
+  top: 50%;
+  left: 0;
+  transform: translateY(-60%);
+}
+
+.category-nav {
+  margin: 0;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 30px;
+  border: 1px solid #ccc;
+  border-radius: 0 10px 10px 0;
+  padding: 20px 10px;
+  list-style: none;
+  width: 30px;
+}
+
+.category-nav li {
+  cursor: pointer;
+  width: 20px;
+}

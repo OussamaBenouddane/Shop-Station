@@ -1,0 +1,60 @@
+.profile-container {
+  padding: 2rem;
+  font-family: Arial, sans-serif;
+}
+
+.items-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1.5rem;
+}
+
+.items-table th,
+.items-table td {
+  padding: 12px 16px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.items-table th {
+  background-color: #f5f5f5;
+  font-weight: bold;
+}
+
+.item-thumbnail {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.actions-cell {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.icon-button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 1.2rem;
+  padding: 6px;
+  border-radius: 6px;
+  transition: background-color 0.2s;
+}
+
+.icon-button.edit {
+  color: #007bff;
+}
+
+.icon-button.edit:hover {
+  background-color: rgba(0, 123, 255, 0.1);
+}
+
+.icon-button.delete {
+  color: #dc3545;
+}
+
+.icon-button.delete:hover {
+  background-color: rgba(220, 53, 69, 0.1);
+}
