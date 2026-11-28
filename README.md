@@ -32,6 +32,7 @@ Shop Station is a simple, clean e-commerce web app for browsing products across 
 - Frontend: React
 - Styling: CSS
 - State management: React Context
+- Backend: ExpressJs
 
 
 ## Roadmap
